@@ -2680,5 +2680,13 @@
     "category": "Productivity Tools",
     "pricing": "Free",
     "featured": false
+  },
+  {
+    "name": "Tokyo Condo Explorer",
+    "url": "https://tokyo-condo-explorer.japandigitalworks.workers.dev/",
+    "description": "Search and filter 1,000 free sample records of 2025 Tokyo condominium transactions by ward, price, area and station, with CSV export.",
+    "category": "Finance Tools",
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
